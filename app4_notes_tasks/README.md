@@ -1,17 +1,77 @@
-# app4_notes_tasks
 
-A new Flutter project.
+# Offline Notes & Task Manager
 
-## Getting Started
+## Student Information
 
-This project is a starting point for a Flutter application.
+- Name: Obafusi Newness
+- Matric Number: 24/10MSS087
+- Department: Software Engineering
+- Level: 300 Level
+- Institution: Thomas Adewumi University
+- Course: TAU-CSC 307
 
-A few resources to get you started if this is your first Flutter project:
+## Project Description
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+A Flutter application for creating, organizing and managing
+personal notes and tasks using local storage.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Features
+
+- Create, read, update and delete notes and tasks
+- Automatic creation timestamps
+- Mark tasks as completed or pending
+- Pin important notes and tasks
+- Real-time search by title and description
+- Filter notes, tasks, completed and pinned items
+- Dashboard with task statistics
+- Persistent local storage using SharedPreferences
+- Responsive Material UI interface
+
+## Technologies Used
+
+- Flutter
+- Dart
+- Material UI
+- SharedPreferences
+- JSON serialization
+- Git and GitHub
+
+## How to Run
+
+1. Install the Flutter SDK.
+2. Open the project directory.
+3. Run `flutter pub get`.
+4. Run `flutter run -d edge --web-port=8080`.
+
+## Testing
+
+Run the following commands:
+
+- `flutter analyze`
+- `flutter test`
+
+Automated tests cover JSON serialization and default
+note properties.
+
+Manual testing covers CRUD operations, search, filtering,
+pinning, task completion and local storage persistence.
+
+## Screenshots
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Search
+
+![Search](screenshots/search.png)
+
+### Completed Tasks
+
+![Completed Tasks](screenshots/completed.png)
+
+## Offline Storage
+
+Notes and tasks are stored locally using SharedPreferences.
+No external database or API is required for data operations.
+Browser storage is specific to the browser profile and origin.
