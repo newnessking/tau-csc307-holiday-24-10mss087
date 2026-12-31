@@ -8,48 +8,67 @@
 - Department: Software Engineering
 - Level: 300 Level
 - Institution: Thomas Adewumi University
+- Flutter Version: 3.50.4
+- Dart Version: 3.14.4
 
 ## Project Overview
 
 This repository contains two Flutter applications
-developed for the TAU-CSC 307 holiday assignment.
+developed for the TAU-CSC 307 holiday assignment,
+as required for Software Engineering students.
 
 ## App 1: Student Digital ID & Profile Card
 
-A personalized digital student identity application.
-
-Features:
+### Features
 
 - Student identity and academic information
-- Avatar and biography
-- Contact information
+- Profile avatar and biography
+- Email, phone and GitHub contact information
 - Light and dark mode
 - Responsive user interface
 
 [App 1 Documentation](app1_profile_card/README.md)
 
-![App 1 Preview](app1_profile_card/screenshots/light_mode1.png)
+### Screenshots
+
+#### Light Mode
+
+![Light Mode](app1_profile_card/screenshots/light_mode1.png)
+
+#### Dark Mode
+
+![Dark Mode](app1_profile_card/screenshots/Dark_mode2.png)
 
 ## App 4: Offline Notes & Task Manager
 
-A local productivity application for managing notes
-and tasks without an external database.
-
-Features:
+### Features
 
 - Create, read, update and delete notes and tasks
-- Persistent local storage
-- Real-time search
+- Persistent local storage using SharedPreferences
+- Real-time search by title and content
 - Task completion tracking
 - Pin important items
 - Automatic timestamps
 - Dashboard and filtering
+- JSON serialization and asynchronous data operations
 
-[App 4 Documentation](app4_notes_tasks/README.md)
+[App 4 Documentation](app4_notes_app/README.md)
 
-![App 4 Preview](app4_notes_tasks/screenshots/dashboard.png)
+### Screenshots
 
-## Technologies
+#### Dashboard
+
+![Dashboard](app4_notes_app/screenshots/dashboard.png)
+
+#### Search
+
+![Search](app4_notes_app/screenshots/search.png)
+
+#### Completed Tasks
+
+![Completed Tasks](app4_notes_app/screenshots/completed.png)
+
+## Technologies Used
 
 - Flutter
 - Dart
@@ -57,31 +76,36 @@ Features:
 - SharedPreferences
 - Git and GitHub
 
-## Running the Applications
+## Running App 1
 
-Navigate into either application folder and run:
-
+    cd app1_profile_card
     flutter pub get
     flutter run -d edge
 
-For App 4, use a consistent port to retain browser storage:
+## Running App 4
 
+From the repository root:
+
+    cd app4_notes_app
+    flutter pub get
     flutter run -d edge --web-port=8080
+
+A consistent port allows App 4 to retain its browser
+storage between sessions.
 
 ## Testing
 
 Both applications passed static code analysis and
 two automated tests each.
 
-To repeat the checks, run these commands inside
-each application folder:
+Run the following inside either application folder:
 
     flutter analyze
     flutter test
 
 ## Platform Support
 
-Both applications were tested successfully using
-Microsoft Edge on Windows 11.
+Both applications were tested using Microsoft Edge
+on Windows 11.
 
 Android APK builds have not been tested.
