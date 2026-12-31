@@ -51,12 +51,18 @@ Run the following commands to verify:
 - `flutter analyze`
 - `flutter test`
 
+
 ## Screenshots
 
 ### Light Mode
 
-![Light Mode](screenshots/light_mode.png)
+![Light Mode 1](screenshots/light_mode1.png)
+
+![Light Mode 2](screenshots/light_mode2.png)
 
 ### Dark Mode
 
-![Dark Mode](screenshots/dark_mode.png)
+![Dark Mode 1](screenshots/Dark_mode1.jpg)
+
+![Dark Mode 2](screenshots/Dark_mode2.png)
+
