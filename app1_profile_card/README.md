@@ -1,17 +1,62 @@
-# student_digital_id
 
-A new Flutter project.
+# Student Digital ID & Profile Card
 
-## Getting Started
+## Student Information
 
-This project is a starting point for a Flutter application.
+- Name: Obafusi Newness
+- Matric Number: 24/10MSS087
+- Department: Software Engineering
+- Level: 300 Level
+- Institution: Thomas Adewumi University
+- Course: TAU-CSC 307
 
-A few resources to get you started if this is your first Flutter project:
+## Project Description
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+A Flutter application that displays a student's digital
+identity, academic profile, biography and contact information.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Features
+
+- Personalized student digital ID card
+- Student avatar with initials
+- Academic and personal information
+- Contact information
+- Light and dark mode switching
+- Responsive and scrollable interface
+
+## Technologies Used
+
+- Flutter
+- Dart
+- Material UI
+- Git and GitHub
+
+## How to Run
+
+1. Install the Flutter SDK.
+2. Open the project directory.
+3. Run `flutter pub get`.
+4. Run `flutter run -d edge`.
+
+## Testing
+
+The application passed static code analysis and two
+automated widget tests covering:
+
+- Student profile information
+- Light and dark mode switching
+
+Run the following commands to verify:
+
+- `flutter analyze`
+- `flutter test`
+
+## Screenshots
+
+### Light Mode
+
+![Light Mode](screenshots/light_mode.png)
+
+### Dark Mode
+
+![Dark Mode](screenshots/dark_mode.png)
